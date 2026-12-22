@@ -3,6 +3,9 @@ import json, os, shutil, subprocess, sys, tempfile
 
 import openpyxl
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")  # in được tiếng Việt cả khi Windows không dùng UTF-8
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 BANG = os.path.join(HERE, "..", "3-Giao-vien", "Bang-theo-doi-hoc-vien.xlsx")
 # Số tích lũy tuần 1 đến 4, tên giả

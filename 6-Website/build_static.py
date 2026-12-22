@@ -6,6 +6,9 @@ Thường không cần chạy tay, cap_nhat_tuan.py tự gọi file này.
 import csv, html, json, os, sys
 from datetime import datetime
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")  # in được tiếng Việt cả khi Windows không dùng UTF-8
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = sys.argv[1] if len(sys.argv) > 1 else HERE
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "site")

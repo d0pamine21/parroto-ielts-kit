@@ -17,6 +17,9 @@ from datetime import datetime
 
 import openpyxl
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")  # in được tiếng Việt cả khi Windows không dùng UTF-8
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 if len(sys.argv) not in (4, 5, 6):
     raise SystemExit(__doc__)
