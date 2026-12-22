@@ -1,0 +1,14 @@
+# Số liệu thật của học sinh, không đưa lên GitHub
+so-lieu*.json
+!6-Website/so-lieu.mau.json
+ket-qua*.csv
+6-Website/site/
+*-co-so-lieu.xlsx
+du-lieu-lop/
+
+.DS_Store
+~$*
+__pycache__/
+node_modules/
+.venv/
+lessons.json
